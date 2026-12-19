@@ -1,0 +1,19 @@
+# Python / Backend
+backend/.venv/
+backend/__pycache__/
+**/__pycache__/
+*.pyc
+backend/pitchside.db
+backend/pitchside.db-shm
+backend/pitchside.db-wal
+
+# Node / Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+.env.local
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
